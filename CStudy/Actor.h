@@ -1,5 +1,5 @@
 #pragma once
-class Actor
+class AActor
 {
 };
 

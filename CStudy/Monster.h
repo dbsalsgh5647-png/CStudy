@@ -1,13 +1,10 @@
 #pragma once
-#include "FVector2D.h"
+#include "Vector2D.h"
 #include "Character.h"
 
-class AMonster : public Character
-
+class AMonster : public ACharacter
 {
-
 public:
-
-	 
-
+	virtual void Move() override;
 };
+

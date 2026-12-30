@@ -1,31 +1,26 @@
 #pragma once
-#include "FVector2D.h"
+#include "Vector2D.h"
+#include "Actor.h"
 
-class Character
+class ACharacter : public AActor
 {
-
 public:
-
 	FVector2D Location;
 
 	char Shape;
 
-
 	//member variable
 	//property
-	float AttackPawer;
+	float AttakcPower;
 	float HP;
-	float DefencePawer;
-
-
+	float DefencePower;
 
 	//member function
 	//method
-
-
-	void Move();
+	//자식에서 재정의 할수도 있으니,  vfptr 가르켜라
+	virtual void Move();
 	void Attack();
-	void Defence();
 	void Battle();
-
+	void Defence();
 };
+

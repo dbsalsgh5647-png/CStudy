@@ -1,19 +1,19 @@
-#include<iostream>
+#include <iostream>
 #include "Character.h"
 
-void Character::Move()
+void ACharacter::Move()
 {
-	std::cout << "캐릭터 이동" << std::endl;
+	std::cout << " 움직인다." << std::endl;
 }
 
-void Character::Attack()
-{
-}
-
-void Character::Defence()
+void ACharacter::Attack()
 {
 }
 
-void Character::Battle()
+void ACharacter::Battle()
+{
+}
+
+void ACharacter::Defence()
 {
 }
